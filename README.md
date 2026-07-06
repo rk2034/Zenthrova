@@ -18,6 +18,32 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Sanity Studio
+
+This project already includes a Sanity Content Studio in `studio-portfolio/` and a connected frontend client in `src/lib/sanity.ts`.
+
+To run the studio locally:
+
+```bash
+npm run studio
+```
+
+If port `3333` is already in use, run the alternate port command:
+
+```bash
+npm run studio:port
+```
+
+To configure the frontend, copy `.env.local.example` to `.env.local` and set your values:
+
+```env
+NEXT_PUBLIC_SANITY_PROJECT_ID=ry4ytc4f
+NEXT_PUBLIC_SANITY_DATASET=production
+SANITY_API_TOKEN=
+```
+
+If your dataset is public, the frontend can read data without a token. Add `SANITY_API_TOKEN` only for authenticated server-side requests.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More

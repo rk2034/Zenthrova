@@ -15,7 +15,7 @@ export default function Hero() {
               transition={{ duration: 0.5 }}
             >
               <p className="text-sm font-mono tracking-widest uppercase text-accent mb-4">
-                Creative Developer & Designer
+                Creative Web Agency
               </p>
               <h1 className="font-heading text-5xl md:text-7xl font-bold tracking-tight text-text-primary leading-[1.1] mb-6">
                 Building digital experiences that matter.
@@ -28,7 +28,7 @@ export default function Hero() {
               transition={{ duration: 0.5, delay: 0.1 }}
             >
               <p className="text-lg md:text-xl text-text-secondary max-w-xl leading-relaxed mb-10">
-                I specialize in crafting premium web applications with a focus on modern aesthetics, 
+                We specialize in crafting premium web applications with a focus on modern aesthetics, 
                 fluid animations, and robust engineering. 
               </p>
               
@@ -37,7 +37,7 @@ export default function Hero() {
                   href="#projects"
                   className="inline-flex items-center gap-2 rounded-lg bg-accent px-8 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-accent-hover hover:shadow-md active:scale-[0.98]"
                 >
-                  View My Work
+                  View Our Work
                 </a>
                 <a
                   href="#contact"

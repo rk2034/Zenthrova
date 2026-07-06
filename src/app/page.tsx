@@ -3,7 +3,7 @@ import {
   Hero, 
   About, 
   Projects, 
-  Experience, 
+  Experience,
   Services, 
   Contact 
 } from "@/components";
